@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "600185008937",
+    "project_id": "ahmed-f60fe",
+    "storage_bucket": "ahmed-f60fe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:600185008937:android:2bbd3a6d172a6ae9fb3d38",
+        "android_client_info": {
+          "package_name": "com.example.intro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApSEjyW-QLJ4GxdvWuGujSU6qqwH8N2uI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:600185008937:android:a669c39e848d7916fb3d38",
+        "android_client_info": {
+          "package_name": "com.example.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApSEjyW-QLJ4GxdvWuGujSU6qqwH8N2uI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
